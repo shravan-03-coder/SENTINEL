@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+sentinel.db
+storage/
+logs/
+.env
+frontend/node_modules/
+frontend/dist/
